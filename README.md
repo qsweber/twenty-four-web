@@ -39,7 +39,7 @@ AWS CDK (`cdk/`) manages the S3 + CloudFront infrastructure. To work with it loc
 ```bash
 cd cdk
 npm install
-npx cdk diff twenty-four-web-dev        # or twenty-four-web-production
+npx cdk diff twenty-four-web-dev        # or twenty-four-web-prod
 npx cdk deploy twenty-four-web-dev
 ```
 

@@ -16,8 +16,8 @@ jobs:
       environment: dev
       run-deploy: true
 
-  production-preview:
-    name: CDK Diff (production)
+  prod-preview:
+    name: CDK Diff (prod)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -29,4 +29,4 @@ jobs:
           role-to-assume: arn:aws:iam::120356305272:role/github-actions-deploy
           aws-region: us-west-2
       - run: cd cdk && npm ci
-      - run: cd cdk && npx cdk diff twenty-four-web-production
+      - run: cd cdk && npx cdk diff twenty-four-web-prod

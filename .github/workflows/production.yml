@@ -12,7 +12,7 @@ jobs:
   ci:
     uses: ./.github/workflows/ci.yml
     with:
-      stack: production
+      stack: prod
       environment: prod
       run-deploy: true
 
@@ -28,7 +28,7 @@ jobs:
           node-version: 22
       - uses: actions/download-artifact@v8
         with:
-          name: build-production
+          name: build-prod
       - name: get-npm-version
         id: package-version
         run: |
