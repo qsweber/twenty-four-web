@@ -8,6 +8,14 @@ permissions:
   id-token: write
   contents: read
 
+# Only one run may deploy an environment at a time: overlapping runs race on
+# the same CloudFormation stack ("is in CREATE_IN_PROGRESS state and can not
+# be updated"). Queue rather than cancel, since cancelling a run mid-deploy
+# can leave the stack stuck.
+concurrency:
+  group: deploy-prod
+  cancel-in-progress: false
+
 jobs:
   ci:
     uses: ./.github/workflows/ci.yml
