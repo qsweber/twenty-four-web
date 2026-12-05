@@ -45,5 +45,5 @@ npx cdk deploy twenty-four-web-dev
 
 CI (`.github/workflows/ci.yml`) runs `cdk deploy`, then syncs the built `out/`
 directory to S3 and invalidates the CloudFront distribution. Pull requests
-deploy to `dev-twentyfour.quinnweber.com`; pushes to `main` deploy to
+deploy to `twentyfour-dev.quinnweber.com`; pushes to `main` deploy to
 `twentyfour.quinnweber.com`.
